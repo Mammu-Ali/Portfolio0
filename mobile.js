@@ -36,7 +36,7 @@
       <p>I build intelligent, cloud-ready applications — from deep learning experiments to polished full-stack products.</p>
       <div class="m-note">${badge("Spark")}<div><b>Now building</b>AI models that learn</div></div>
       <div class="m-actions">${action("projects","View projects","ArrowR","m-primary")}
-        ${pair(action("resume","Download resume","Download")+action("ask","Ask my AI","Spark"))}</div>
+        ${pair(action("download","Download resume","Download")+action("ask","Ask my AI","Spark"))}</div>
       <div class="m-stats">${stat("4+","Featured projects")}${stat("6","Certifications")}${stat("2024–27","BCA · AI & Cloud")}</div>
       <figure><img src="assets/b06c1.png" alt="Muhammed Ali" fetchpriority="high">
         <span class="m-chip">AI / ML</span><span class="m-chip">${glyph("Cloud",16)}Cloud</span>
@@ -56,7 +56,7 @@
         <b>Top projects</b>
         ${[["travelcrm","TC","Web app · Dashboard","React · Tailwind CSS"],["fake-news","FN","AI / ML","Python · Deep Learning"],["ai-notes","AN","AI · Productivity","Python · Cloud"]].map(([id,mark,category,skills])=>`<button data-action="${id}" class="m-note"><span class="m-badge">${mark}</span><span><b>${category}</b>${titles[id]}<small>${skills}</small></span></button>`).join("")}
         <b>Key skills</b>${chips("Python|React|Node.js|Flask|MongoDB|Deep Learning|Figma|Cloud|GitHub")}
-        ${action("resume","Download resume","Download","m-primary")}${action("availability","Book a 20-min call","Cal")}${action("email","Email me","Mail1")}`)+link("home",icon("Back")+"Back to full portfolio"));
+        ${action("download","Download resume","Download","m-primary")}${action("availability","Book a 20-min call","Cal")}${action("email","Email me","Mail1")}`)+link("home",icon("Back")+"Back to full portfolio"));
     section("about","01 — About me","Turning ideas into <em>intelligent</em> products","I’m a BCA student specialising in AI & Cloud Computing. I enjoy taking an idea from a Figma frame to a working product — designing the interface, building it with modern web tools, and adding intelligence with machine learning.",
       action("skills","More about me")+tile(`<b>Now</b><h3>Exploring deep learning and cloud computing.</h3>${chips("Deep Learning|Cloud Computing|Python")}`)+pair(tile(stat("2024–27","BCA · AI & Cloud Computing"))+tile(stat("4+","Featured projects"))+tile(stat("AI + Cloud","Core technical interests"),"m-wide")));
     section("numbers","02 — By the numbers","Measured in <em>shipped</em> work","Availability, quality and the work behind the portfolio. Performance and time split are sample data.",
@@ -112,15 +112,16 @@
       ["ai-notes","AN","Python · NLP · Cloud","AI · Productivity","An AI-assisted note-taking app that summarises and organises your notes.","Python|NLP|Cloud"]
     ];
     section("resume","08 — Résumé","One page. <em>Everything</em> you need.","A recruiter-friendly summary of my education, projects and skills — ready to download or share.",
-      tile(`${row(brand+stat("Muhammed Ali","AI & Cloud Computing Developer"))}
-        <div>${link("github-profile","GitHub")} · ${link("linkedin","LinkedIn")} · ${link("home","Portfolio")}</div><hr>
-        <b>Summary</b><p>BCA student building intelligent, cloud-ready applications — from deep learning experiments to polished full-stack products.</p>
+      tile(`${row('<img class="m-brand" alt="" src="assets/resume-photo.jpg">'+stat("Muhammed Ali","MERN Stack Developer"))}
+        <div>${link("github-profile","GitHub")} · ${link("linkedin","LinkedIn")} · ${link("email","Email")} · ${link("phone","Call")}</div><hr>
+        <b>Summary</b><p>BCA student building full-stack applications with React, Node.js, Express and MongoDB. Open to internships and entry-level roles.</p>
         <b>Education</b>${row("<strong>BCA — AI & Cloud Computing</strong>2024–27")}<b>Projects</b>
-        ${projectsInfo.map(([id,,tools])=>row(`<strong>${titles[id]}</strong>${tools}`)).join("")}
-        <b>Skills</b>${chips("HTML|CSS|JavaScript|React|Python|Flask|Deep Learning|NLP|Git")}`,"m-paper")+
+        ${row("<strong>TrendCart Hub</strong>React · Firebase · Bootstrap")}
+        ${row("<strong>Facial Recognition Attendance System</strong>Python · OpenCV · SQLite")}
+        <b>Skills</b>${chips("HTML|CSS|JavaScript|React|Python|Node.js|MongoDB|Express.js|Git")}`,"m-paper")+
       tile(`${row(badge("File")+stat("Muhammed_Ali_Resume.pdf","PDF · 1 page"))}${action("download","Download PDF","Download","m-primary")}${action("web","View as web page","ArrowUr")}`)+
       row(badge("File")+stat("ATS-friendly layout","Clean single-column structure that scans in seconds."))+
-      row(badge("Link")+stat("Links to work","Explore each project in the portfolio."))+
+      row(badge("Link")+stat("GitHub and LinkedIn","Open either profile directly from the PDF."))+
       row(badge("Refresh")+stat("Always current","Updated whenever I ship something new."))+
       action("share","Share portfolio","ArrowUr"));
     const [, , , ,description,tags]=projectsInfo[0];
@@ -173,7 +174,8 @@
   }
 
   const navItems = {home:"Home",about:"About",skills:"Skills",projects:"Projects",experience:"Experience",education:"Education",resume:"Résumé",ask:"Ask my portfolio",availability:"Book a call",contact:"Contact"};
-  const socialItems={"github-profile":"GitHub",linkedin:"LinkedIn",instagram:"Instagram",email:"Email",whatsapp:"WhatsApp"};
+  const profiles={"github-profile":"GitHub",linkedin:"LinkedIn",...(cfg.instagram?{instagram:"Instagram"}:{})};
+  const socialItems={...profiles,email:"Email",phone:"Call",whatsapp:"WhatsApp"};
   const linksFor = items=>Object.entries(items).map(([key,label])=>link(key,label)).join("");
   function connect(){
     section("availability","17 — Availability","Let’s find <em>a time</em>","Book a 20-min intro call — internships, collaborations, or just to talk product. Free, friendly, no pressure.",
@@ -186,7 +188,7 @@
       faqs.map((f,i)=>`<details name="questions" class="m-card" ${!i?"open":""}><summary><b>0${i+1}</b>${$$("p",layer("Question",f))[1].textContent.trim()}</summary><p>${$("p",layer("Answer",f)).textContent.trim()}</p></details>`).join("")+
       tile(`<h3>Still curious?</h3><p>Send a message and let’s talk about your project or internship.</p>${action("contact","Contact me","ArrowUr","m-primary")}`,"m-warm"));
     section("contact","19 — Contact","Let’s work <em>together</em>","Have a project, internship or idea in mind? Send a message and I’ll get back to you.",
-      action("focus","Send a message","Send","m-primary")+action("email","your.email@example.com","Mail1")+action("whatsapp","Chat on WhatsApp","Chat","m-open")+
+      action("focus","Send a message","Send","m-primary")+action("email","Email me","Mail1")+action("phone","+91 77367 73466","Phone")+action("whatsapp","Chat on WhatsApp","Chat","m-open")+
       `<form id="m-contact" class="m-card m-panel"><h3>Send a quick message</h3><p>Fill the form and I’ll get back to you.</p>
         <label>Name<span class="m-note">${icon("User")}<input name="Name" placeholder="Your name" required autocomplete="name"></span></label>
         <label>Email<span class="m-note">${icon("Mail1")}<input name="Email" type="email" placeholder="you@email.com" required autocomplete="email"></span></label>
@@ -205,7 +207,7 @@
       <hr>${row("<small>Designed in Figma · Built with HTML, CSS & JavaScript</small>"+action("home",icon("ArrowUp",14)+"Back to top","","m-chip"))}`;
     pages.wordmark="Muhammed Ali";
     pages.footer=`<hr><small>© ${today.getFullYear()} Muhammed Ali · AI & Cloud Computing Developer</small>
-      ${row(link("home","Back to top ↑"))}<div class="m-wrap">${linksFor({"github-profile":"GitHub",linkedin:"LinkedIn",instagram:"Instagram"})}</div>`;
+      ${row(link("home","Back to top ↑"))}<div class="m-wrap">${linksFor(profiles)}</div>`;
   }
   function chipsForContact(){
     return named("Chip /",layer("Interest Chips",contacts)).map(b=>{

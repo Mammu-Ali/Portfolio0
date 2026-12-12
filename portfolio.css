@@ -167,6 +167,14 @@ html[data-theme=light] img[src$=".png"] { filter:invert(1) hue-rotate(180deg); }
 .resume-paper h2 { margin:22px 0 4px;font-size:16px;color:#3e5485; }
 .resume-paper p + p { margin-top:5px; }
 .resume-paper a { display:inline-block;color:#41568d;margin-top:20px; }
+.phone-contact,.resume-contact {display:flex;align-items:center;gap:10px;padding:15px 22px;border:1px solid #ffffff30;border-radius:999px;background:#ffffff0d;font-size:15px}
+.resume-contact {gap:18px;border-radius:20px;font-size:14px;line-height:1.65}
+.resume-contact img {border-radius:14px}
+.resume-contact a {color:#b8cfff}
+.resume-contact a:hover,#resume [data-name="Resume Paper"] a:hover {text-decoration:underline}
+#resume [data-name="Resume Paper"] {background:#f8f8fb}
+#resume [data-name="Resume Paper"] a {color:#385996;font-weight:600}
+#resume [data-name="Resume Paper"] [data-name="Project"] {flex-wrap:wrap;gap:4px}
 @media (max-width: 1680px) {
   #section-rail { display:none; }
   #floating-actions { width:auto; right:12px; bottom:14px; }

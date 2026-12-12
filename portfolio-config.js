@@ -1,9 +1,10 @@
 // Add your public destinations here when they are ready.
 window.portfolioLinks = {
-  email: "",
-  whatsapp: "", // International number, including country code.
-  github: "",
-  linkedin: "",
+  email: "mammuali1881@gmail.com",
+  phone: "+917736773466",
+  whatsapp: "917736773466",
+  github: "https://github.com/Mammu-Ali",
+  linkedin: "https://www.linkedin.com/in/muhammed-ali-64a520329/",
   instagram: "",
   blog: "",
   newsletter: "", // Hosted subscription form URL.

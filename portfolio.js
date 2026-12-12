@@ -46,7 +46,8 @@ function external(url, label) {
   catch { message("This link is unavailable."); }
 }
 function social(key) {
-  if(key === "email") return external(cfg.email && "mailto:"+cfg.email,"The contact email");
+  if(key === "phone") return location.assign("tel:"+cfg.phone);
+  if(key === "email") return location.assign("mailto:"+cfg.email);
   if(key === "whatsapp") return external(cfg.whatsapp && "https://wa.me/"+cfg.whatsapp.replace(/\D/g,""),"The WhatsApp number");
   external(cfg[key],key === "github" ? "The GitHub profile" : "The "+key+" profile");
 }
@@ -231,12 +232,17 @@ function sendEnquiry(fields){
 }
 if(cfg.email)$("p",layer("Email Pill",contacts)).textContent=cfg.email;
 bind(layer("Email Pill",contacts),()=>social("email"));bind(layer("Btn / WhatsApp",contacts),()=>social("whatsapp"));
-named("Social /",contacts).forEach(b=>bind(b,()=>social(b.dataset.name.slice(8).toLowerCase()),b.dataset.name));
+function bindProfile(b) {
+  const label=b.dataset.name.split(" / ")[1],key=label.toLowerCase();
+  if(!cfg[key]) {b.hidden=true;return;}
+  bind(b,()=>social(key),label);
+}
+named("Social /",contacts).forEach(bindProfile);
 const subs=layer("Form",$("#sitemap")),subInput=replaceField($("p",layer("Email Input",subs)),"Email for newsletter","email");subInput.required=true;
 function subscribe(){if(subInput.reportValidity())external(cfg.newsletter,"The newsletter signup");}
 bind(layer("Subscribe",subs),subscribe);subInput.onkeydown=e=>{if(e.key==="Enter")subscribe();};
 layers("Link",$("#sitemap")).forEach(b=>bind(b,()=>{const label=b.textContent.trim(),id=findProject(label); if(id)return project(id);if(/^(GitHub|LinkedIn|WhatsApp|Email)$/i.test(label))return social(label.toLowerCase());go(label);}));
-named("Footer /",$("#footer")).forEach(b=>bind(b,()=>social(b.dataset.name.slice(9).toLowerCase()),b.dataset.name));
+named("Footer /",$("#footer")).forEach(bindProfile);
 bind(layer("Back To Top Link"),()=>go("home"));$$("p",$("#sitemap")).filter(p=>p.textContent.trim()==="Back to top").forEach(p=>bind(p.parentElement,()=>go("home")));
 $$("p",$("#github")).filter(p=>p.textContent.trim().startsWith("View GitHub")).forEach(p=>bind(p.parentElement,()=>social("github")));
 bind(layer("State=Default",$("#writing")),()=>external(cfg.blog,"The blog"));
