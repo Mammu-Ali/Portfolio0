@@ -1,0 +1,30 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="icon/instagram">
+<path id="Vector" d="M5.46667 2H10.5333C12.4479 2 14 3.55208 14 5.46667V10.5333C14 12.4479 12.4479 14 10.5333 14H5.46667C3.55208 14 2 12.4479 2 10.5333V5.46667C2 3.55208 3.55208 2 5.46667 2Z" stroke-width="2" stroke="url(#paint0_linear_0_6)"/>
+<path id="Vector_2" d="M10.7333 8C10.7333 9.50958 9.50958 10.7333 8 10.7333C6.49042 10.7333 5.26667 9.50958 5.26667 8C5.26667 6.49042 6.49042 5.26667 8 5.26667C9.50958 5.26667 10.7333 6.49042 10.7333 8Z" stroke-width="2" stroke="url(#paint1_linear_0_6)"/>
+<path id="Vector_3" d="M11.5333 5.26667C11.9752 5.26667 12.3333 4.90849 12.3333 4.46667C12.3333 4.02484 11.9752 3.66667 11.5333 3.66667C11.0915 3.66667 10.7333 4.02484 10.7333 4.46667C10.7333 4.90849 11.0915 5.26667 11.5333 5.26667Z" fill="url(#paint2_linear_0_6)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_6" x1="3.71429" y1="12.2857" x2="12.2857" y2="3.71429" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FEDA77"/>
+<stop offset="0.25" stop-color="#5C8CFF"/>
+<stop offset="0.5" stop-color="#DD2A7B"/>
+<stop offset="0.75" stop-color="#8134AF"/>
+<stop offset="1" stop-color="#515BD4"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_6" x1="6.04762" y1="9.95238" x2="9.95238" y2="6.04762" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FEDA77"/>
+<stop offset="0.25" stop-color="#5C8CFF"/>
+<stop offset="0.5" stop-color="#DD2A7B"/>
+<stop offset="0.75" stop-color="#8134AF"/>
+<stop offset="1" stop-color="#515BD4"/>
+</linearGradient>
+<linearGradient id="paint2_linear_0_6" x1="10.9619" y1="5.0381" x2="12.1048" y2="3.89524" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FEDA77"/>
+<stop offset="0.25" stop-color="#5C8CFF"/>
+<stop offset="0.5" stop-color="#DD2A7B"/>
+<stop offset="0.75" stop-color="#8134AF"/>
+<stop offset="1" stop-color="#515BD4"/>
+</linearGradient>
+</defs>
+</svg>

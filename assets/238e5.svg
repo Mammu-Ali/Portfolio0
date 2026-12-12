@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="42" height="24" viewBox="0 0 42 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Toggle">
+<rect width="42" height="24" rx="12" fill="url(#paint0_linear_0_109)"/>
+<circle id="Ellipse" cx="30" cy="12" r="10" fill="white"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_109" x1="0" y1="12" x2="42" y2="12" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5C8CFF"/>
+<stop offset="1" stop-color="#8B5CF6"/>
+</linearGradient>
+</defs>
+</svg>

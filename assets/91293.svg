@@ -1,0 +1,92 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="760" height="540" viewBox="0 0 760 540" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Device / browser" filter="url(#filter0_d_0_53)">
+<rect x="60" y="30" width="640" height="420" rx="20" fill="white" fill-opacity="0.05"/>
+<rect x="60.5" y="30.5" width="639" height="419" rx="19.5" stroke="url(#paint0_linear_0_53)"/>
+<circle id="Ellipse" cx="83" cy="47" r="5" fill="#FBA2CF" fill-opacity="0.7"/>
+<circle id="Ellipse_2" cx="101" cy="47" r="5" fill="#5C8CFF" fill-opacity="0.7"/>
+<circle id="Ellipse_3" cx="119" cy="47" r="5" fill="#4DCC80" fill-opacity="0.7"/>
+<rect id="ui" x="252" y="38" width="256" height="18" rx="9" fill="white" fill-opacity="0.07"/>
+<g id="Screen">
+<g clip-path="url(#clip0_0_53)">
+<rect x="70" y="64" width="620" height="376" rx="12" fill="#05060B"/>
+<g id="Ellipse_4" filter="url(#filter1_f_0_53)">
+<circle cx="504" cy="157" r="155" fill="#5C8CFF" fill-opacity="0.28"/>
+</g>
+<rect id="ui_2" x="113.4" y="79.04" width="37.2" height="15.04" rx="5" fill="url(#paint1_linear_0_53)"/>
+<rect id="ui_3" x="243.6" y="79.04" width="272.8" height="16.92" rx="8" fill="white" fill-opacity="0.08"/>
+<rect id="ui_4" x="578.4" y="79.04" width="74.4" height="16.92" rx="8" fill="url(#paint2_linear_0_53)"/>
+<g id="ui_5">
+<rect x="113.4" y="139.2" width="124" height="13.16" rx="6.58" fill="white" fill-opacity="0.08"/>
+<rect x="113.9" y="139.7" width="123" height="12.16" rx="6.08" stroke="white" stroke-opacity="0.12"/>
+</g>
+<rect id="ui_6" x="113.4" y="165.52" width="248" height="22.56" rx="6" fill="white" fill-opacity="0.92"/>
+<rect id="ui_7" x="113.4" y="195.6" width="203.36" height="22.56" rx="6" fill="white" fill-opacity="0.92"/>
+<rect id="ui_8" x="113.4" y="225.68" width="153.76" height="22.56" rx="6" fill="url(#paint3_linear_0_53)"/>
+<rect id="ui_9" x="113.4" y="267.04" width="223.2" height="5.264" rx="2.632" fill="white" fill-opacity="0.25"/>
+<rect id="ui_10" x="113.4" y="278.32" width="178.56" height="5.264" rx="2.632" fill="white" fill-opacity="0.25"/>
+<rect id="ui_11" x="113.4" y="300.88" width="99.2" height="26.32" rx="13.16" fill="url(#paint4_linear_0_53)"/>
+<g id="ui_12">
+<rect x="225" y="300.88" width="99.2" height="26.32" rx="13.16" fill="white" fill-opacity="0.08"/>
+<rect x="225.5" y="301.38" width="98.2" height="25.32" rx="12.66" stroke="white" stroke-opacity="0.14"/>
+</g>
+<g id="ui_13">
+<rect x="454.4" y="124.16" width="186" height="263.2" rx="22.56" fill="url(#paint5_linear_0_53)"/>
+<rect x="454.9" y="124.66" width="185" height="262.2" rx="22.06" stroke="white" stroke-opacity="0.22"/>
+</g>
+<circle id="Ellipse_5" cx="547.4" cy="208.42" r="31.62" fill="white" fill-opacity="0.28"/>
+<path id="ui_14" d="M480.44 311.56C480.44 280.742 505.423 255.76 536.24 255.76H558.56C589.377 255.76 614.36 280.743 614.36 311.56V383.36H480.44V311.56Z" fill="white" fill-opacity="0.18"/>
+<g id="ui_15">
+<rect x="423.4" y="171.536" width="62" height="15.04" rx="7.52" fill="white" fill-opacity="0.16"/>
+<rect x="423.9" y="172.036" width="61" height="14.04" rx="7.02" stroke="white" stroke-opacity="0.2"/>
+</g>
+<g id="ui_16">
+<rect x="603.2" y="234.704" width="62" height="15.04" rx="7.52" fill="white" fill-opacity="0.16"/>
+<rect x="603.7" y="235.204" width="61" height="14.04" rx="7.02" stroke="white" stroke-opacity="0.2"/>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_0_53" x="0" y="0" width="760" height="540" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="30"/>
+<feGaussianBlur stdDeviation="30"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.5 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_53"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_53" result="shape"/>
+</filter>
+<filter id="filter1_f_0_53" x="279" y="-68" width="450" height="450" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="35" result="effect1_foregroundBlur_0_53"/>
+</filter>
+<linearGradient id="paint0_linear_0_53" x1="60" y1="30" x2="331.345" y2="443.479" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.22"/>
+<stop offset="1" stop-color="white" stop-opacity="0.04"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_53" x1="113.4" y1="86.56" x2="150.6" y2="86.56" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5C8CFF"/>
+<stop offset="1" stop-color="#8B5CF6"/>
+</linearGradient>
+<linearGradient id="paint2_linear_0_53" x1="578.4" y1="87.5" x2="652.8" y2="87.5" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5C8CFF"/>
+<stop offset="1" stop-color="#8B5CF6"/>
+</linearGradient>
+<linearGradient id="paint3_linear_0_53" x1="113.4" y1="236.96" x2="267.16" y2="236.96" gradientUnits="userSpaceOnUse">
+<stop stop-color="#9EBDFF"/>
+<stop offset="1" stop-color="#9EBDFF"/>
+</linearGradient>
+<linearGradient id="paint4_linear_0_53" x1="113.4" y1="314.04" x2="212.6" y2="314.04" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5C8CFF"/>
+<stop offset="1" stop-color="#8B5CF6"/>
+</linearGradient>
+<linearGradient id="paint5_linear_0_53" x1="454.4" y1="124.16" x2="629.117" y2="247.63" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5C8CFF" stop-opacity="0.5"/>
+<stop offset="1" stop-color="#8B5CF6" stop-opacity="0.3"/>
+</linearGradient>
+<clipPath id="clip0_0_53">
+<rect x="70" y="64" width="620" height="376" rx="12" fill="white"/>
+</clipPath>
+</defs>
+</svg>

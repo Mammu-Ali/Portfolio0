@@ -1,0 +1,30 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="icon/instagram">
+<path id="Vector" d="M7.51667 2.75H14.4833C17.1159 2.75 19.25 4.88411 19.25 7.51667V14.4833C19.25 17.1159 17.1159 19.25 14.4833 19.25H7.51667C4.88411 19.25 2.75 17.1159 2.75 14.4833V7.51667C2.75 4.88411 4.88411 2.75 7.51667 2.75Z" stroke-width="2" stroke="url(#paint0_linear_0_29)"/>
+<path id="Vector_2" d="M14.7583 11C14.7583 13.0757 13.0757 14.7583 11 14.7583C8.92433 14.7583 7.24167 13.0757 7.24167 11C7.24167 8.92433 8.92433 7.24167 11 7.24167C13.0757 7.24167 14.7583 8.92433 14.7583 11Z" stroke-width="2" stroke="url(#paint1_linear_0_29)"/>
+<path id="Vector_3" d="M15.8583 7.24167C16.4658 7.24167 16.9583 6.74918 16.9583 6.14167C16.9583 5.53415 16.4658 5.04167 15.8583 5.04167C15.2508 5.04167 14.7583 5.53415 14.7583 6.14167C14.7583 6.74918 15.2508 7.24167 15.8583 7.24167Z" fill="url(#paint2_linear_0_29)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_29" x1="5.10714" y1="16.8929" x2="16.8929" y2="5.10714" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FEDA77"/>
+<stop offset="0.25" stop-color="#5C8CFF"/>
+<stop offset="0.5" stop-color="#DD2A7B"/>
+<stop offset="0.75" stop-color="#8134AF"/>
+<stop offset="1" stop-color="#515BD4"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_29" x1="8.31548" y1="13.6845" x2="13.6845" y2="8.31548" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FEDA77"/>
+<stop offset="0.25" stop-color="#5C8CFF"/>
+<stop offset="0.5" stop-color="#DD2A7B"/>
+<stop offset="0.75" stop-color="#8134AF"/>
+<stop offset="1" stop-color="#515BD4"/>
+</linearGradient>
+<linearGradient id="paint2_linear_0_29" x1="15.0726" y1="6.92738" x2="16.644" y2="5.35595" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FEDA77"/>
+<stop offset="0.25" stop-color="#5C8CFF"/>
+<stop offset="0.5" stop-color="#DD2A7B"/>
+<stop offset="0.75" stop-color="#8134AF"/>
+<stop offset="1" stop-color="#515BD4"/>
+</linearGradient>
+</defs>
+</svg>
